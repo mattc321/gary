@@ -61,7 +61,7 @@
         "npm-asset/gsap": "^2.1",
         "npm-asset/select2": "4.1.0-RC.0",
         "oomphinc/composer-installers-extender": "^2.0",
-        "twig/twig": "~3.29.0",
+        "twig/twig": "~3.32.1",
         "vlucas/phpdotenv": "^5.0",
         "webflo/drupal-finder": "^1.0.0",
         "webmozart/path-util": "^2.3"
